@@ -1,0 +1,10 @@
+:root{--primary:#0b3d91;--accent:#1e88e5;--bg:#f4f8fc}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:#222}
+header{background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;padding:60px 20px;text-align:center}
+nav{background:#fff;padding:12px;text-align:center;position:sticky;top:0;border-bottom:1px solid #ddd}
+nav a{text-decoration:none;color:var(--primary);margin:0 12px;font-weight:bold}
+section{max-width:900px;margin:30px auto;background:#fff;padding:24px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+h2{color:var(--primary)}
+a[href^="tel"],a[href*="wa.me"]{display:inline-block;margin:8px;padding:10px 18px;background:var(--primary);color:#fff;border-radius:8px;text-decoration:none}
+a[href*="wa.me"]{background:#25D366}
+footer{text-align:center;padding:25px;background:#0b3d91;color:#fff;margin-top:40px}
